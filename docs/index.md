@@ -3,13 +3,14 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
+| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-11-11 | 0 |
+| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per Azzurra e IRCnet (suore, impiccato) | 2026-11-11 | 0 |
+| [grumbach/gittonomi](https://github.com/grumbach/gittonomi) | Git on autonomi | 2026-12-01 | 0 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
-| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-11-11 | 0 |
-| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-11-30 | 4 |
+| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-02 | 5 |
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
-| [grumbach/gittonomi](https://github.com/grumbach/gittonomi) | Git on autonomi | 2026-12-01 | 0 |
 | [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
@@ -44,7 +45,6 @@
 | [rosariomoscato/agentic-coding-boilerplate](https://github.com/rosariomoscato/agentic-coding-boilerplate) | Un boilerplate completo per agentic coding con autenticazione, database PostgreSQL, funzionalità di chat AI e componenti UI moderni - perfetto per costruire applicazioni basate sull'intelligenza artificiale e agenti autonomi. | 2026-05-28 | 0 |
 | [ragionevolonta/matematica-applicata](https://github.com/ragionevolonta/matematica-applicata) | la spesa come strumento per studiare le somme ed essere autonomi | 2026-05-27 | 0 |
 | [filippodebiasio2009-lab/capolavoro-unica-simulatore-tattico](https://github.com/filippodebiasio2009-lab/capolavoro-unica-simulatore-tattico) | Sviluppo da zero in Java di un simulatore tattico ad agenti autonomi guidati da Reti Neurali. Progetto per il Capolavoro di Unica. | 2026-05-17 | 0 |
-| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
 | [LolloRega/CoreVision-Lidar-Perception-Pipeline](https://github.com/LolloRega/CoreVision-Lidar-Perception-Pipeline) | Pipeline di percezione 3D per veicoli autonomi: elaborazione di dataset KITTI, filtraggio spaziale e segmentazione di oggetti in tempo reale. | 2026-05-14 | 0 |
 | [santoromarco74/agentic](https://github.com/santoromarco74/agentic) | Il modo degli agenti autonomi | 2026-05-14 | 0 |
 | [samakshchhibb/FYP_auditor](https://github.com/samakshchhibb/FYP_auditor) | AUTONOMI auditing app for SME's | 2026-07-18 | 0 |
@@ -103,13 +103,14 @@
 | [rrauch/autonomi_testnet](https://github.com/rrauch/autonomi_testnet) | Autonomi  Local Dev Testnet Docker Image | 2025-05-05 | 0 |
 | [realrouse/pubant.com](https://github.com/realrouse/pubant.com) | PubAnt is a website that shows you how to create a Website on the Autonomi Network. | 2025-04-29 | 0 |
 | [Madcowe/ant-counter](https://github.com/Madcowe/ant-counter) | A simple counter app that stores it's data on the autonomi network | 2025-04-27 | 0 |
+| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-11-11 | 0 |
+| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per Azzurra e IRCnet (suore, impiccato) | 2026-11-11 | 0 |
+| [grumbach/gittonomi](https://github.com/grumbach/gittonomi) | Git on autonomi | 2026-12-01 | 0 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
-| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-11-11 | 0 |
-| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-11-30 | 4 |
+| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-02 | 5 |
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
-| [grumbach/gittonomi](https://github.com/grumbach/gittonomi) | Git on autonomi | 2026-12-01 | 0 |
 | [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
@@ -144,7 +145,6 @@
 | [rosariomoscato/agentic-coding-boilerplate](https://github.com/rosariomoscato/agentic-coding-boilerplate) | Un boilerplate completo per agentic coding con autenticazione, database PostgreSQL, funzionalità di chat AI e componenti UI moderni - perfetto per costruire applicazioni basate sull'intelligenza artificiale e agenti autonomi. | 2026-05-28 | 0 |
 | [ragionevolonta/matematica-applicata](https://github.com/ragionevolonta/matematica-applicata) | la spesa come strumento per studiare le somme ed essere autonomi | 2026-05-27 | 0 |
 | [filippodebiasio2009-lab/capolavoro-unica-simulatore-tattico](https://github.com/filippodebiasio2009-lab/capolavoro-unica-simulatore-tattico) | Sviluppo da zero in Java di un simulatore tattico ad agenti autonomi guidati da Reti Neurali. Progetto per il Capolavoro di Unica. | 2026-05-17 | 0 |
-| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
 | [LolloRega/CoreVision-Lidar-Perception-Pipeline](https://github.com/LolloRega/CoreVision-Lidar-Perception-Pipeline) | Pipeline di percezione 3D per veicoli autonomi: elaborazione di dataset KITTI, filtraggio spaziale e segmentazione di oggetti in tempo reale. | 2026-05-14 | 0 |
 | [santoromarco74/agentic](https://github.com/santoromarco74/agentic) | Il modo degli agenti autonomi | 2026-05-14 | 0 |
 | [samakshchhibb/FYP_auditor](https://github.com/samakshchhibb/FYP_auditor) | AUTONOMI auditing app for SME's | 2026-07-18 | 0 |
@@ -203,8 +203,8 @@
 | [rrauch/autonomi_testnet](https://github.com/rrauch/autonomi_testnet) | Autonomi  Local Dev Testnet Docker Image | 2025-05-05 | 0 |
 | [realrouse/pubant.com](https://github.com/realrouse/pubant.com) | PubAnt is a website that shows you how to create a Website on the Autonomi Network. | 2025-04-29 | 0 |
 | [Madcowe/ant-counter](https://github.com/Madcowe/ant-counter) | A simple counter app that stores it's data on the autonomi network | 2025-04-27 | 0 |
-| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-11-11 | 0 |
+| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [sandy1000-dev/Autonomi-Downloader](https://github.com/sandy1000-dev/Autonomi-Downloader) | A browser based downloader for the Autonomi network | 2026-09-29 | 1 |
@@ -233,8 +233,8 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
-| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-11-11 | 0 |
+| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [sandy1000-dev/Autonomi-Downloader](https://github.com/sandy1000-dev/Autonomi-Downloader) | A browser based downloader for the Autonomi network | 2026-09-29 | 1 |
@@ -263,8 +263,8 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
+| [gofastercloud/boetticher](https://github.com/gofastercloud/boetticher) | Opinionated, reproducible Proxmox homelab platform with a Debian/nftables gateway, DNS/NTP, PKI/mTLS, Zabbix, central logging, encrypted recovery, and safe network/storage automation. | 2026-12-02 | 0 |
 | [network-analytics/NetCalyx](https://github.com/network-analytics/NetCalyx) | Type-safe network protocol parsing & telemetry collection | 2026-11-30 | 15 |
-| [gofastercloud/boetticher](https://github.com/gofastercloud/boetticher) | Opinionated, reproducible Proxmox homelab platform with a Debian/nftables gateway, DNS/NTP, PKI/mTLS, Zabbix, central logging, encrypted recovery, and safe network/storage automation. | 2026-10-21 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
 | [skepty2333/claude-antiban](https://github.com/skepty2333/claude-antiban) | Set up and self-check a Claude-safe network environment (system proxy + HTTPS_PROXY, no TUN): step-by-step guide, agent skill, stdlib self-check | 2026-11-13 | 2 |
 | [ShepherdGal/Netcheck](https://github.com/ShepherdGal/Netcheck) | A calm Windows app that checks your internet, finds your fastest DNS and applies safe network tweaks - in plain words. | 2026-11-19 | 2 |
@@ -316,8 +316,8 @@
 | [happybeing/safe-filesystem](https://github.com/happybeing/safe-filesystem) | A POSIX compatible 'local-first' filesystem API for Safe Network | 2024-02-19 | 0 |
 | [happybeing/shareable-p2p-drive](https://github.com/happybeing/shareable-p2p-drive) | A secure, shareable, decentralised drive for Safe Network with local-first, multi-user read/write access | 2024-02-19 | 0 |
 | [willief/ntracking](https://github.com/willief/ntracking) | Set Up Safe Network Nodes Stats & Tracking. | 2024-02-10 | 0 |
+| [gofastercloud/boetticher](https://github.com/gofastercloud/boetticher) | Opinionated, reproducible Proxmox homelab platform with a Debian/nftables gateway, DNS/NTP, PKI/mTLS, Zabbix, central logging, encrypted recovery, and safe network/storage automation. | 2026-12-02 | 0 |
 | [network-analytics/NetCalyx](https://github.com/network-analytics/NetCalyx) | Type-safe network protocol parsing & telemetry collection | 2026-11-30 | 15 |
-| [gofastercloud/boetticher](https://github.com/gofastercloud/boetticher) | Opinionated, reproducible Proxmox homelab platform with a Debian/nftables gateway, DNS/NTP, PKI/mTLS, Zabbix, central logging, encrypted recovery, and safe network/storage automation. | 2026-10-21 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
 | [skepty2333/claude-antiban](https://github.com/skepty2333/claude-antiban) | Set up and self-check a Claude-safe network environment (system proxy + HTTPS_PROXY, no TUN): step-by-step guide, agent skill, stdlib self-check | 2026-11-13 | 2 |
 | [ShepherdGal/Netcheck](https://github.com/ShepherdGal/Netcheck) | A calm Windows app that checks your internet, finds your fastest DNS and applies safe network tweaks - in plain words. | 2026-11-19 | 2 |
