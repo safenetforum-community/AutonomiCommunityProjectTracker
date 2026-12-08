@@ -3,9 +3,10 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per Azzurra e IRCnet (suore, impiccato) | 2026-11-11 | 0 |
+| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per Azzurra e IRCnet (suore, impiccato) | 2026-11-11 | 0 |
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
@@ -102,10 +103,10 @@
 | [happybeing/dweb-app-names](https://github.com/happybeing/dweb-app-names) | Names - manage memorable names for websites on Autonomi | 2025-06-02 | 1 |
 | [happybeing/dweb-app-scratchchat](https://github.com/happybeing/dweb-app-scratchchat) | ScratchChat - a peer-to-peer chat for Autonomi in a standard web browser (uses the dweb REST API) | 2025-06-02 | 1 |
 | [safenetforum-community/aips](https://github.com/safenetforum-community/aips) | Autonomi Improvement Proposals | 2025-05-19 | 0 |
-| [safenetforum-community/autonomi-extra](https://github.com/safenetforum-community/autonomi-extra) | Useful Rust code for Autonomi network, maintained by community | 2025-05-12 | 2 |
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per Azzurra e IRCnet (suore, impiccato) | 2026-11-11 | 0 |
+| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per Azzurra e IRCnet (suore, impiccato) | 2026-11-11 | 0 |
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
@@ -202,7 +203,6 @@
 | [happybeing/dweb-app-names](https://github.com/happybeing/dweb-app-names) | Names - manage memorable names for websites on Autonomi | 2025-06-02 | 1 |
 | [happybeing/dweb-app-scratchchat](https://github.com/happybeing/dweb-app-scratchchat) | ScratchChat - a peer-to-peer chat for Autonomi in a standard web browser (uses the dweb REST API) | 2025-06-02 | 1 |
 | [safenetforum-community/aips](https://github.com/safenetforum-community/aips) | Autonomi Improvement Proposals | 2025-05-19 | 0 |
-| [safenetforum-community/autonomi-extra](https://github.com/safenetforum-community/autonomi-extra) | Useful Rust code for Autonomi network, maintained by community | 2025-05-12 | 2 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
@@ -264,9 +264,9 @@
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
 | [network-analytics/NetCalyx](https://github.com/network-analytics/NetCalyx) | Type-safe network protocol parsing & telemetry collection | 2026-11-30 | 15 |
-| [msimoo/NetPulse](https://github.com/msimoo/NetPulse) | Local Wi-Fi and internet diagnostics and safe network tuning for Windows, macOS, and Linux. | 2026-12-06 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
-| [skepty2333/claude-antiban](https://github.com/skepty2333/claude-antiban) | Set up and self-check a Claude-safe network environment (system proxy + HTTPS_PROXY, no TUN): step-by-step guide, agent skill, stdlib self-check | 2026-11-13 | 2 |
+| [msimoo/NetPulse](https://github.com/msimoo/NetPulse) | Local Wi-Fi and internet diagnostics and safe network tuning for Windows, macOS, and Linux. | 2026-12-06 | 0 |
+| [skepty2333/claude-antiban](https://github.com/skepty2333/claude-antiban) | Set up and self-check a Claude-safe network environment (system proxy + HTTPS_PROXY, no TUN): step-by-step guide, agent skill, stdlib self-check | 2026-12-08 | 3 |
 | [ShepherdGal/Netcheck](https://github.com/ShepherdGal/Netcheck) | A calm Windows app that checks your internet, finds your fastest DNS and applies safe network tweaks - in plain words. | 2026-12-05 | 0 |
 | [gofastercloud/boetticher](https://github.com/gofastercloud/boetticher) | Opinionated, reproducible Proxmox homelab platform with a Debian/nftables gateway, DNS/NTP, PKI/mTLS, Zabbix, central logging, encrypted recovery, and safe network/storage automation. | 2026-12-07 | 0 |
 | [huzaifa380900-cell/Site-Scanner](https://github.com/huzaifa380900-cell/Site-Scanner) | SiteScanner is a robust web security application that audits websites to identify active technologies, underlying security protocols, and potential vulnerabilities. • Hardened Security: Engineered with robust validation mechanisms to strictly mitigate Server-Side Request Forgery (SSRF) and ensure safe network execution. | 2026-11-05 | 1 |
@@ -318,9 +318,9 @@
 | [happybeing/shareable-p2p-drive](https://github.com/happybeing/shareable-p2p-drive) | A secure, shareable, decentralised drive for Safe Network with local-first, multi-user read/write access | 2024-02-19 | 0 |
 | [willief/ntracking](https://github.com/willief/ntracking) | Set Up Safe Network Nodes Stats & Tracking. | 2024-02-10 | 0 |
 | [network-analytics/NetCalyx](https://github.com/network-analytics/NetCalyx) | Type-safe network protocol parsing & telemetry collection | 2026-11-30 | 15 |
-| [msimoo/NetPulse](https://github.com/msimoo/NetPulse) | Local Wi-Fi and internet diagnostics and safe network tuning for Windows, macOS, and Linux. | 2026-12-06 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
-| [skepty2333/claude-antiban](https://github.com/skepty2333/claude-antiban) | Set up and self-check a Claude-safe network environment (system proxy + HTTPS_PROXY, no TUN): step-by-step guide, agent skill, stdlib self-check | 2026-11-13 | 2 |
+| [msimoo/NetPulse](https://github.com/msimoo/NetPulse) | Local Wi-Fi and internet diagnostics and safe network tuning for Windows, macOS, and Linux. | 2026-12-06 | 0 |
+| [skepty2333/claude-antiban](https://github.com/skepty2333/claude-antiban) | Set up and self-check a Claude-safe network environment (system proxy + HTTPS_PROXY, no TUN): step-by-step guide, agent skill, stdlib self-check | 2026-12-08 | 3 |
 | [ShepherdGal/Netcheck](https://github.com/ShepherdGal/Netcheck) | A calm Windows app that checks your internet, finds your fastest DNS and applies safe network tweaks - in plain words. | 2026-12-05 | 0 |
 | [gofastercloud/boetticher](https://github.com/gofastercloud/boetticher) | Opinionated, reproducible Proxmox homelab platform with a Debian/nftables gateway, DNS/NTP, PKI/mTLS, Zabbix, central logging, encrypted recovery, and safe network/storage automation. | 2026-12-07 | 0 |
 | [huzaifa380900-cell/Site-Scanner](https://github.com/huzaifa380900-cell/Site-Scanner) | SiteScanner is a robust web security application that audits websites to identify active technologies, underlying security protocols, and potential vulnerabilities. • Hardened Security: Engineered with robust validation mechanisms to strictly mitigate Server-Side Request Forgery (SSRF) and ensure safe network execution. | 2026-11-05 | 1 |
