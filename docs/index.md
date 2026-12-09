@@ -3,11 +3,13 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per Azzurra e IRCnet (suore, impiccato) | 2026-11-11 | 0 |
-| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
+| [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
+| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
-| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
+| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
+| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
 | [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
@@ -101,13 +103,13 @@
 | [happybeing/awe](https://github.com/happybeing/awe) | A Website Publisher/Browser for Autonomi (demo) | 2025-06-02 | 8 |
 | [happybeing/dweb-app-fileman](https://github.com/happybeing/dweb-app-fileman) | Fileman - a file manager (as a dynamic decentralised web app) for Autonomi | 2025-06-02 | 1 |
 | [happybeing/dweb-app-names](https://github.com/happybeing/dweb-app-names) | Names - manage memorable names for websites on Autonomi | 2025-06-02 | 1 |
-| [happybeing/dweb-app-scratchchat](https://github.com/happybeing/dweb-app-scratchchat) | ScratchChat - a peer-to-peer chat for Autonomi in a standard web browser (uses the dweb REST API) | 2025-06-02 | 1 |
-| [safenetforum-community/aips](https://github.com/safenetforum-community/aips) | Autonomi Improvement Proposals | 2025-05-19 | 0 |
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per Azzurra e IRCnet (suore, impiccato) | 2026-11-11 | 0 |
-| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
+| [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
+| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
-| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
+| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
+| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
 | [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
@@ -201,8 +203,7 @@
 | [happybeing/awe](https://github.com/happybeing/awe) | A Website Publisher/Browser for Autonomi (demo) | 2025-06-02 | 8 |
 | [happybeing/dweb-app-fileman](https://github.com/happybeing/dweb-app-fileman) | Fileman - a file manager (as a dynamic decentralised web app) for Autonomi | 2025-06-02 | 1 |
 | [happybeing/dweb-app-names](https://github.com/happybeing/dweb-app-names) | Names - manage memorable names for websites on Autonomi | 2025-06-02 | 1 |
-| [happybeing/dweb-app-scratchchat](https://github.com/happybeing/dweb-app-scratchchat) | ScratchChat - a peer-to-peer chat for Autonomi in a standard web browser (uses the dweb REST API) | 2025-06-02 | 1 |
-| [safenetforum-community/aips](https://github.com/safenetforum-community/aips) | Autonomi Improvement Proposals | 2025-05-19 | 0 |
+| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
@@ -233,6 +234,7 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
+| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
