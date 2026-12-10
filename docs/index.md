@@ -3,19 +3,22 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
+| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
+| [Rushing-to-freedom/autonomi-pointer-escrow](https://github.com/Rushing-to-freedom/autonomi-pointer-escrow) | Trustless escrow for buying and selling Pointers in Autonomi 2.0, settled in ANT on Arbitrum One. | 2026-12-10 | 0 |
+| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
+| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
+| [mickvandijke/ant-browser-extension](https://github.com/mickvandijke/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-09 | 0 |
+| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-09 | 0 |
+| [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
+| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
-| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
-| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
-| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
-| [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
-| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
-| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
 | [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
@@ -100,22 +103,22 @@
 | [ambled/atr](https://github.com/ambled/atr) | Autonomi Transaction Reporter | 2025-07-09 | 0 |
 | [alessandro-pettinaro/AcquaNav](https://github.com/alessandro-pettinaro/AcquaNav) | Backend in TypeScript per la gestione di Navigation Plan di droni marini autonomi: autenticazione JWT con ruoli, validazione percorsi rispetto alle aree vietate, export JSON/PDF. Stack Node.js, Express, MongoDB. | 2026-06-03 | 0 |
 | [AlexMechis73/MARS-Team-Market-Analysis-and-Research-Specialists-](https://github.com/AlexMechis73/MARS-Team-Market-Analysis-and-Research-Specialists-) | Un sistema collaborativo di agenti AI intelligenti per l'intelligence di mercato avanzata Missione del Progetto Creare un team sinergico di agenti AI autonomi in grado di condurre ricerche di mercato end-to-end: dall'identificazione di nicchie promettenti e analisi della concorrenza, alla previsione | 2025-06-26 | 0 |
-| [happybeing/awe](https://github.com/happybeing/awe) | A Website Publisher/Browser for Autonomi (demo) | 2025-06-02 | 8 |
-| [happybeing/dweb-app-fileman](https://github.com/happybeing/dweb-app-fileman) | Fileman - a file manager (as a dynamic decentralised web app) for Autonomi | 2025-06-02 | 1 |
-| [happybeing/dweb-app-names](https://github.com/happybeing/dweb-app-names) | Names - manage memorable names for websites on Autonomi | 2025-06-02 | 1 |
+| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
+| [Rushing-to-freedom/autonomi-pointer-escrow](https://github.com/Rushing-to-freedom/autonomi-pointer-escrow) | Trustless escrow for buying and selling Pointers in Autonomi 2.0, settled in ANT on Arbitrum One. | 2026-12-10 | 0 |
+| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
+| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
+| [mickvandijke/ant-browser-extension](https://github.com/mickvandijke/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-09 | 0 |
+| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-09 | 0 |
+| [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
+| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
-| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
-| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
-| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
-| [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
-| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
-| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
 | [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
@@ -200,12 +203,10 @@
 | [ambled/atr](https://github.com/ambled/atr) | Autonomi Transaction Reporter | 2025-07-09 | 0 |
 | [alessandro-pettinaro/AcquaNav](https://github.com/alessandro-pettinaro/AcquaNav) | Backend in TypeScript per la gestione di Navigation Plan di droni marini autonomi: autenticazione JWT con ruoli, validazione percorsi rispetto alle aree vietate, export JSON/PDF. Stack Node.js, Express, MongoDB. | 2026-06-03 | 0 |
 | [AlexMechis73/MARS-Team-Market-Analysis-and-Research-Specialists-](https://github.com/AlexMechis73/MARS-Team-Market-Analysis-and-Research-Specialists-) | Un sistema collaborativo di agenti AI intelligenti per l'intelligence di mercato avanzata Missione del Progetto Creare un team sinergico di agenti AI autonomi in grado di condurre ricerche di mercato end-to-end: dall'identificazione di nicchie promettenti e analisi della concorrenza, alla previsione | 2025-06-26 | 0 |
-| [happybeing/awe](https://github.com/happybeing/awe) | A Website Publisher/Browser for Autonomi (demo) | 2025-06-02 | 8 |
-| [happybeing/dweb-app-fileman](https://github.com/happybeing/dweb-app-fileman) | Fileman - a file manager (as a dynamic decentralised web app) for Autonomi | 2025-06-02 | 1 |
-| [happybeing/dweb-app-names](https://github.com/happybeing/dweb-app-names) | Names - manage memorable names for websites on Autonomi | 2025-06-02 | 1 |
-| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-09 | 0 |
+| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [sandy1000-dev/Autonomi-Downloader](https://github.com/sandy1000-dev/Autonomi-Downloader) | A browser based downloader for the Autonomi network | 2026-09-29 | 1 |
@@ -234,9 +235,10 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
-| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-09 | 0 |
+| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-09 | 0 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [sandy1000-dev/Autonomi-Downloader](https://github.com/sandy1000-dev/Autonomi-Downloader) | A browser based downloader for the Autonomi network | 2026-09-29 | 1 |
