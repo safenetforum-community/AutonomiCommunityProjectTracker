@@ -3,8 +3,9 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
-| [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
+| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
+| [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
 | [YodelSinatra/Compiletter](https://github.com/YodelSinatra/Compiletter) | Generatore di lettere compilabili: crea file HTML autonomi con campi da riempire, destinatari a spunta, stampa ed export Word. Nessuna installazione, funziona offline. | 2026-12-12 | 0 |
 | [mickvandijke/ant-browser-extension](https://github.com/mickvandijke/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-11 | 1 |
@@ -17,7 +18,6 @@
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-11 | 1 |
 | [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
-| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
@@ -103,8 +103,9 @@
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
 | [ilenia-unida/Sito-web-Portofolio-Automazioni-N8N](https://github.com/ilenia-unida/Sito-web-Portofolio-Automazioni-N8N) | Repository del mio sito web personale che illustra flussi di lavoro complessi creati con n8n e soluzioni AI basate su Google Gemini. Esplora 15+ progetti di Lead Scoring, RAG Chatbot e integrazione di sistemi. Focus: Sistemi Autonomi & Scalabili. | 2025-12-17 | 1 |
-| [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-06 | 2 |
+| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
+| [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
 | [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
 | [YodelSinatra/Compiletter](https://github.com/YodelSinatra/Compiletter) | Generatore di lettere compilabili: crea file HTML autonomi con campi da riempire, destinatari a spunta, stampa ed export Word. Nessuna installazione, funziona offline. | 2026-12-12 | 0 |
 | [mickvandijke/ant-browser-extension](https://github.com/mickvandijke/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-11 | 1 |
@@ -117,7 +118,6 @@
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-11 | 1 |
 | [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
-| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
