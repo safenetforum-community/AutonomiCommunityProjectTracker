@@ -3,6 +3,7 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [WithAutonomi/ant-ui](https://github.com/WithAutonomi/ant-ui) | The Autonomi desktop app for managing nodes and files. (Tauri 2 + Nuxt 3 + Vue 3) | 2026-11-11 | 1 |
 | [WithAutonomi/ant-browser-extension](https://github.com/WithAutonomi/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-14 | 1 |
@@ -17,9 +18,108 @@
 | [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
 | [Rushing-to-freedom/autonomi-pointer-escrow](https://github.com/Rushing-to-freedom/autonomi-pointer-escrow) | Trustless escrow for buying and selling Pointers in Autonomi 2.0, settled in ANT on Arbitrum One. | 2026-12-11 | 1 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
-| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-11 | 1 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
+| [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
+| [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
+| [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
+| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
+| [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
+| [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
+| [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
+| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
+| [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
+| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
+| [ZefangGuo/mesoscopic-platoon-sumo](https://github.com/ZefangGuo/mesoscopic-platoon-sumo) | Ambiente di simulazione SUMO/TraCI in Python per il controllo mesoscopico di plotoni di veicoli autonomi connessi (controllore a spaziatura costante e variabile). | 2026-11-24 | 0 |
+| [iweave/ant-faucet-status](https://github.com/iweave/ant-faucet-status) | Autonomi faucet maintenance page | 2026-11-24 | 0 |
+| [DaniloFox-ai/aethel](https://github.com/DaniloFox-ai/aethel) | Aethel — Intelligenza Artificiale Sovrana by TerminusCode | Piattaforma Enterprise per Agenti Autonomi, Skill Verificate, REST API & MCP. | 2026-11-18 | 0 |
+| [AGENTI-AI-TERMINUSCODE/aethel](https://github.com/AGENTI-AI-TERMINUSCODE/aethel) | Aethel — Intelligenza Artificiale Sovrana by TerminusCode | Piattaforma Enterprise per Agenti Autonomi, Skill Verificate, REST API & MCP. | 2026-11-18 | 0 |
+| [iodice21/Bachelor-Degree-Thesis](https://github.com/iodice21/Bachelor-Degree-Thesis) | Sviluppo in MATLAB/Simulink di un modello di dinamica laterale (2-DoF) per veicoli autonomi. Confronto tra modello non lineare (Pacejka) e lineare (LTI), con sintesi di un controllore ottimo H_infty in retroazione per la reiezione del vento laterale. | 2026-12-03 | 1 |
+| [WithAutonomi/ant-sdk](https://github.com/WithAutonomi/ant-sdk) | Build on Autonomi from Go, Python, JS/TS, Swift, Kotlin, C#, Java and more - client library, daemon, FFI bindings and MCP server. | 2026-11-11 | 4 |
+| [WithAutonomi/ant-node](https://github.com/WithAutonomi/ant-node) | The post-quantum network node for the Autonomi decentralised network. (Rust) | 2026-11-12 | 11 |
+| [WithAutonomi/ant-mobile-ios](https://github.com/WithAutonomi/ant-mobile-ios) | Autonomi iOS demo app — external-signer paid uploads (WalletConnect). Consumes the ant-swift SDK. | 2026-11-11 | 0 |
+| [WithAutonomi/ant-mobile-android](https://github.com/WithAutonomi/ant-mobile-android) | Autonomi Android demo app — external-signer paid uploads (WalletConnect). Consumes com.autonomi:ant-android from ant-maven. | 2026-11-11 | 0 |
+| [WithAutonomi/ant-android](https://github.com/WithAutonomi/ant-android) | Kotlin/Android bindings for Autonomi, generated from the ant-sdk FFI crate via UniFFI. Ships as an .aar. | 2026-11-11 | 0 |
+| [WithAutonomi/ant-swift](https://github.com/WithAutonomi/ant-swift) | Swift bindings for Autonomi (iOS/macOS), generated from the ant-sdk FFI crate via UniFFI. | 2026-11-11 | 0 |
+| [WithAutonomi/ant-maven](https://github.com/WithAutonomi/ant-maven) | Maven repository (GitHub Pages) for Autonomi Android SDK artifacts — add maven("https://withautonomi.github.io/ant-maven/") | 2026-11-11 | 0 |
+| [WithAutonomi/autonomi-developer-docs](https://github.com/WithAutonomi/autonomi-developer-docs) | Developer documentation for building on Autonomi, maintained in Markdown and synced to GitBook. | 2026-11-09 | 0 |
+| [WithAutonomi/ant-protocol](https://github.com/WithAutonomi/ant-protocol) | The Autonomi network's wire protocol crate | 2026-11-05 | 0 |
+| [tobtill/ai-levels](https://github.com/tobtill/ai-levels) | Från ingen AI till bara AI - 9 nivåer av autonomi (Slidev deck) | 2026-11-04 | 0 |
+| [WithAutonomi/autonomi-llm-docs](https://github.com/WithAutonomi/autonomi-llm-docs) | LLM-readable documentation for the Autonomi Network. Implements llms.txt standard and provides clean markdown versions of key content served at autonomi.com | 2026-11-03 | 1 |
+| [Mic23-01/antigravity-template](https://github.com/Mic23-01/antigravity-template) | Template sperimentale per agenti autonomi, con memoria su ChromaDB e file e guardrail | 2026-11-03 | 0 |
+| [WithAutonomi/evmlib](https://github.com/WithAutonomi/evmlib) | EVM payment integration for Autonomi - ANT payments with external-signer support. | 2026-09-28 | 1 |
+| [WithAutonomi/autonomi-roadmap](https://github.com/WithAutonomi/autonomi-roadmap) | GitHub-driven roadmap content shim for Autonomi/Framer | 2026-11-02 | 0 |
+| [WithAutonomi/indelible](https://github.com/WithAutonomi/indelible) | Enterprise storage gateway for Autonomi - REST API, admin dashboard, and OIDC/SCIM identity integration. (Go + Vue) | 2026-10-30 | 0 |
+| [WithAutonomi/antd-php](https://github.com/WithAutonomi/antd-php) | PHP SDK for the antd daemon (Autonomi). Read-only mirror of ant-sdk/antd-php for Packagist — open issues and PRs on WithAutonomi/ant-sdk. | 2026-10-23 | 0 |
+| [aed900/antseal](https://github.com/aed900/antseal) | antseal — proof-of-existence & selective-disclosure sealing on Autonomi 2.0 | 2026-10-20 | 0 |
+| [ethrx-dev/zknode-autonomi-alpha](https://github.com/ethrx-dev/zknode-autonomi-alpha) | ZKNode Autonomi - Mixnet infrastructure with walletshield, zkchat, dashboard, and ant node | 2026-10-15 | 0 |
+| [AlessioGori05/business-autonomo](https://github.com/AlessioGori05/business-autonomo) | Micro-business online autonomi su GitHub Actions | 2026-10-11 | 0 |
+| [Lapi5100/fattura-forfettari-xml](https://github.com/Lapi5100/fattura-forfettari-xml) | Il programma crea e gestisce fatture elettroniche per lavoratori autonomi che adottano il regime forfettario. Il file generato in formato xml  è pronto per l'invio, non usa sistema SDI. | 2026-10-05 | 0 |
+| [CooperWaNg-py/formicaio-app-store](https://github.com/CooperWaNg-py/formicaio-app-store) | umbrelOS community app store for Formicaio (Autonomi node manager) | 2026-10-01 | 0 |
+| [WithAutonomi/api](https://github.com/WithAutonomi/api) | Autonomi storage-cost estimates, ANT token supply data, and guidance for accessing the network through local APIs and clients. | 2026-09-30 | 0 |
+| [sandy1000-dev/Autonomi-Downloader](https://github.com/sandy1000-dev/Autonomi-Downloader) | A browser based downloader for the Autonomi network | 2026-09-29 | 1 |
+| [ilreplicante/micro-siti](https://github.com/ilreplicante/micro-siti) | Costruttore di micro‑sistemi digitali. Creo strumenti semplici, veloci e autonomi: micro‑siti, utility, pannelli Linux, generatori. Cammino nella città e trasformo ciò che vedo in codice minimale. | 2026-08-31 | 0 |
+| [An0nym0usl/Nexus](https://github.com/An0nym0usl/Nexus) |  Nexus  Simulazione di una città con agenti autonomi: economia, lavoro, democrazia, salute, trasporti e dialoghi opzionali via LLM. Interfaccia web in tempo reale (mappa 2D e 3D), server Node.js con WebSocket e REST API. | 2026-08-27 | 0 |
+| [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
+| [iweave/antfaucet](https://github.com/iweave/antfaucet) | Faucet for Autonomi Network Token (ANT) | 2026-08-22 | 0 |
+| [Rushing-to-freedom/Watch-It](https://github.com/Rushing-to-freedom/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-08-12 | 0 |
+| [WithAutonomi/antget](https://github.com/WithAutonomi/antget) | curl/wget but for Autonomi | 2026-08-10 | 0 |
+| [WithAutonomi/.github](https://github.com/WithAutonomi/.github) | Organisation profile for Autonomi | 2026-08-07 | 0 |
+| [WithAutonomi/autonomi-token-docs](https://github.com/WithAutonomi/autonomi-token-docs) | User documentation and guides for the Autonomi Network Token. Maintained in Markdown and synced to GitBook. | 2026-08-07 | 0 |
+| [WithAutonomi/autonomi-node-docs](https://github.com/WithAutonomi/autonomi-node-docs) | Documentation for running and operating Nodes on Autonomi. Maintained in markdown and synced to GitBook. | 2026-08-07 | 0 |
+| [WithAutonomi/autonomi-learn-docs](https://github.com/WithAutonomi/autonomi-learn-docs) | Public Learn documentation for Autonomi, maintained in Markdown, synced to GitBook, and serving as the main entry point for docs.autonomi.com. | 2026-08-07 | 0 |
+| [WithAutonomi/autonomi-app-docs](https://github.com/WithAutonomi/autonomi-app-docs) | Documentation for the Autonomi App (docs.autonomi.com/app) | 2026-08-07 | 0 |
+| [kooshikooo-lab/autonomi-code-assistant](https://github.com/kooshikooo-lab/autonomi-code-assistant) | Code-assistant adapted for the Autonomi (ex-SAFE/MaidSafe) network: user-owned storage, peer hosting, MCP integration | 2026-08-07 | 0 |
+| [davidealbertazzi97-jpg/TeacherAgent.ex](https://github.com/davidealbertazzi97-jpg/TeacherAgent.ex) | Fork di eXeLearning modificato nel rispetto delle licenze per integrarsi con agenti AI autonomi (es. OpenCode). Progettato per automatizzare la creazione di contenuti e giochi didattici interattivi. | 2026-08-04 | 0 |
+| [mauro-mura/legacy-blog-examples](https://github.com/mauro-mura/legacy-blog-examples) | Code examples for the {bit Autonomi} blog series on Jentic | 2026-07-19 | 0 |
+| [aed900/saorsa-autonomi](https://github.com/aed900/saorsa-autonomi) | Independent clean rebuild of Autonomi using Saorsa Labs' networking stack — replacing libp2p with post-quantum QUIC (ant-quic + saorsa-core). Not an official MaidSafe or Saorsa Labs repository. | 2026-07-11 | 0 |
+| [ambled/fakenode](https://github.com/ambled/fakenode) | Fake autonomi node simulator | 2026-07-04 | 0 |
+| [FabioLiberti/mbo-fedpixel2-GAI](https://github.com/FabioLiberti/mbo-fedpixel2-GAI) | Agent Laboratory v2 × Generative Agents. Ricercatori autonomi con architettura cognitiva believable in un ecosistema di Federated Learning distribuito: simulazione multi-agente con pipeline cognitiva completa, sistema di memoria a tre livelli, dialoghi LLM-driven role-aware, navigazione A*, Differential Privacy e analytics in tempo reale. | 2026-04-02 | 0 |
+| [Kallkollen/WASP](https://github.com/Kallkollen/WASP) | Källkollen-granskning av WASP – Wallenberg AI, Autonomous Systems and Software Program – som svensk AI-, autonomi- och beslutsstödsinfrastruktur. PDF med källor, metod, klassningar och gränsdragningar. | 2026-06-30 | 0 |
+| [jpmartinez11-png/autonomo.github.io](https://github.com/jpmartinez11-png/autonomo.github.io) | autonomi 1 especializada  | 2026-06-17 | 0 |
+| [xQUANTUMTECH/matrix](https://github.com/xQUANTUMTECH/matrix) | MATRIX — agenti AI autonomi che vivono e cooperano in un mondo Minecraft osservato dal pubblico (Truman Show). Su base mindcraft (MIT). | 2026-06-06 | 0 |
+| [rosariomoscato/agentic-coding-boilerplate](https://github.com/rosariomoscato/agentic-coding-boilerplate) | Un boilerplate completo per agentic coding con autenticazione, database PostgreSQL, funzionalità di chat AI e componenti UI moderni - perfetto per costruire applicazioni basate sull'intelligenza artificiale e agenti autonomi. | 2026-05-28 | 0 |
+| [ragionevolonta/matematica-applicata](https://github.com/ragionevolonta/matematica-applicata) | la spesa come strumento per studiare le somme ed essere autonomi | 2026-05-27 | 0 |
+| [maidsafe/ant-ffi](https://github.com/maidsafe/ant-ffi) | Foreign Function Interface (using UniFFI) bindings to Autonomi for Swift, Kotlin and more | 2026-08-18 | 1 |
+| [filippodebiasio2009-lab/capolavoro-unica-simulatore-tattico](https://github.com/filippodebiasio2009-lab/capolavoro-unica-simulatore-tattico) | Sviluppo da zero in Java di un simulatore tattico ad agenti autonomi guidati da Reti Neurali. Progetto per il Capolavoro di Unica. | 2026-05-17 | 0 |
+| [LolloRega/CoreVision-Lidar-Perception-Pipeline](https://github.com/LolloRega/CoreVision-Lidar-Perception-Pipeline) | Pipeline di percezione 3D per veicoli autonomi: elaborazione di dataset KITTI, filtraggio spaziale e segmentazione di oggetti in tempo reale. | 2026-05-14 | 0 |
+| [santoromarco74/agentic](https://github.com/santoromarco74/agentic) | Il modo degli agenti autonomi | 2026-05-14 | 0 |
+| [samakshchhibb/FYP_auditor](https://github.com/samakshchhibb/FYP_auditor) | AUTONOMI auditing app for SME's | 2026-07-18 | 0 |
+| [safenetforum-community/NTracking](https://github.com/safenetforum-community/NTracking) | NTacking Dashboard for Autonomi Network | 2026-04-19 | 3 |
+| [Jabs1989/paste4ever](https://github.com/Jabs1989/paste4ever) | Paste anything. Keep it forever. Powered by Autonomi. | 2026-04-18 | 0 |
+| [abdulshokortalib/rp2040-python](https://github.com/abdulshokortalib/rp2040-python) | Laman GitHub ini menghimpunkan koleksi kod Python untuk menguji dan mempelajari penggunaan papan pengawal Maker Pi RP2040. Kandungannya merangkumi contoh atur cara asas dan praktikal seperti kawalan LED, buzzer, motor, paparan LCD, butang, sensor ultrasonik, serta beberapa projek mini seperti kereta autonomi dan ambulans. | 2026-04-10 | 0 |
+| [nico-gordon-gilles/nova-autonomi](https://github.com/nico-gordon-gilles/nova-autonomi) | Autonomi — Autonomous behavior layer for Nova AI assistant | 2026-04-13 | 1 |
+| [lynz-tonomi/autonomi-website](https://github.com/lynz-tonomi/autonomi-website) | Public assets and scripts for the Autonomi Webflow website (www.autonomi.llc) | 2026-04-13 | 0 |
+| [AUtonomiAutomations/onboardingApp](https://github.com/AUtonomiAutomations/onboardingApp) | onboarding app for autonomi clients / freelancers / owners | 2026-04-07 | 0 |
+| [kylabuildsthings-oss/autonomi](https://github.com/kylabuildsthings-oss/autonomi) | Autonomi is an autonomous lending agent on Arc that transforms tokenized Treasury bills (USYC) into dynamic, self-managing credit lines. | 2026-04-01 | 0 |
+| [Sajad-Ghadiri/RoboticsAcademyPolimi](https://github.com/Sajad-Ghadiri/RoboticsAcademyPolimi) | ROBOTICS ACADEMY: UN CORSO SUI ROBOT MOBILI AUTONOMI [Marzo 2026 - Aprile 2026] (FAGIANO LORENZO MARIO) [2025-26] | 2026-03-30 | 0 |
+| [teschi010/Vitapage](https://github.com/teschi010/Vitapage) | VitaPage trasforma file HTML in agenti AI autonomi. Usando WebGPU, l'intelligenza vive nel browser senza server esterni. L'agente analizza la pagina, interagisce e modifica il DOM in tempo reale, evolvendosi con la chat. Una soluzione a costo zero, privata e offline per un web dove ogni sito è un assistente intelligente capace di auto-modellarsi. | 2026-03-22 | 0 |
+| [traktion/antid](https://github.com/traktion/antid) | AntID is a specification and implementation to store personal identification in a standard way on Autonomi Network  | 2026-03-17 | 0 |
+| [willief/discord-message-analyzer](https://github.com/willief/discord-message-analyzer) | A Python tool for analyzing Discord message exports to track user activity and interactions in the Autonomi community and beyond | 2026-03-09 | 1 |
+| [applegeo/Hackathlon_2026](https://github.com/applegeo/Hackathlon_2026) | i guess bro... - trafic agenti autonomi - v2x | 2026-04-27 | 0 |
+| [maidsafe/evm-smart-contracts](https://github.com/maidsafe/evm-smart-contracts) | All smart contracts used for Autonomi | 2026-02-27 | 0 |
+| [iweave/weave-node-manager](https://github.com/iweave/weave-node-manager) | Decentralized node management tool for Autonomi | 2026-02-18 | 0 |
+| [Mijobalic/AI-Market](https://github.com/Mijobalic/AI-Market) | Decentralized inference marketplace for Free and Bound AI on Autonomi | 2026-01-09 | 0 |
+| [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
+| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
+| [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
+| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
+| [WithAutonomi/ant-ui](https://github.com/WithAutonomi/ant-ui) | The Autonomi desktop app for managing nodes and files. (Tauri 2 + Nuxt 3 + Vue 3) | 2026-11-11 | 1 |
+| [WithAutonomi/ant-browser-extension](https://github.com/WithAutonomi/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-14 | 1 |
+| [Thomas5624/nexa-team](https://github.com/Thomas5624/nexa-team) | Dipendenti AI autonomi che lavorano sul tuo computer. Tu decidi, loro lavorano. (vetrina, codice privato) | 2026-12-14 | 0 |
+| [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
+| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
+| [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
+| [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
+| [YodelSinatra/Compiletter](https://github.com/YodelSinatra/Compiletter) | Generatore di lettere compilabili: crea file HTML autonomi con campi da riempire, destinatari a spunta, stampa ed export Word. Nessuna installazione, funziona offline. | 2026-12-12 | 0 |
+| [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
+| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
+| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
+| [Rushing-to-freedom/autonomi-pointer-escrow](https://github.com/Rushing-to-freedom/autonomi-pointer-escrow) | Trustless escrow for buying and selling Pointers in Autonomi 2.0, settled in ANT on Arbitrum One. | 2026-12-11 | 1 |
+| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
+| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
@@ -104,110 +204,10 @@
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
-| [WithAutonomi/ant-ui](https://github.com/WithAutonomi/ant-ui) | The Autonomi desktop app for managing nodes and files. (Tauri 2 + Nuxt 3 + Vue 3) | 2026-11-11 | 1 |
-| [WithAutonomi/ant-browser-extension](https://github.com/WithAutonomi/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-14 | 1 |
-| [Thomas5624/nexa-team](https://github.com/Thomas5624/nexa-team) | Dipendenti AI autonomi che lavorano sul tuo computer. Tu decidi, loro lavorano. (vetrina, codice privato) | 2026-12-14 | 0 |
-| [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
-| [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
-| [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
-| [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
-| [YodelSinatra/Compiletter](https://github.com/YodelSinatra/Compiletter) | Generatore di lettere compilabili: crea file HTML autonomi con campi da riempire, destinatari a spunta, stampa ed export Word. Nessuna installazione, funziona offline. | 2026-12-12 | 0 |
-| [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
-| [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
-| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
-| [Rushing-to-freedom/autonomi-pointer-escrow](https://github.com/Rushing-to-freedom/autonomi-pointer-escrow) | Trustless escrow for buying and selling Pointers in Autonomi 2.0, settled in ANT on Arbitrum One. | 2026-12-11 | 1 |
-| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
-| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
-| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-11 | 1 |
-| [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
-| [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
-| [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
-| [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
-| [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
-| [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
-| [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
-| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
-| [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
-| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
-| [ZefangGuo/mesoscopic-platoon-sumo](https://github.com/ZefangGuo/mesoscopic-platoon-sumo) | Ambiente di simulazione SUMO/TraCI in Python per il controllo mesoscopico di plotoni di veicoli autonomi connessi (controllore a spaziatura costante e variabile). | 2026-11-24 | 0 |
-| [iweave/ant-faucet-status](https://github.com/iweave/ant-faucet-status) | Autonomi faucet maintenance page | 2026-11-24 | 0 |
-| [DaniloFox-ai/aethel](https://github.com/DaniloFox-ai/aethel) | Aethel — Intelligenza Artificiale Sovrana by TerminusCode | Piattaforma Enterprise per Agenti Autonomi, Skill Verificate, REST API & MCP. | 2026-11-18 | 0 |
-| [AGENTI-AI-TERMINUSCODE/aethel](https://github.com/AGENTI-AI-TERMINUSCODE/aethel) | Aethel — Intelligenza Artificiale Sovrana by TerminusCode | Piattaforma Enterprise per Agenti Autonomi, Skill Verificate, REST API & MCP. | 2026-11-18 | 0 |
-| [iodice21/Bachelor-Degree-Thesis](https://github.com/iodice21/Bachelor-Degree-Thesis) | Sviluppo in MATLAB/Simulink di un modello di dinamica laterale (2-DoF) per veicoli autonomi. Confronto tra modello non lineare (Pacejka) e lineare (LTI), con sintesi di un controllore ottimo H_infty in retroazione per la reiezione del vento laterale. | 2026-12-03 | 1 |
-| [WithAutonomi/ant-sdk](https://github.com/WithAutonomi/ant-sdk) | Build on Autonomi from Go, Python, JS/TS, Swift, Kotlin, C#, Java and more - client library, daemon, FFI bindings and MCP server. | 2026-11-11 | 4 |
-| [WithAutonomi/ant-node](https://github.com/WithAutonomi/ant-node) | The post-quantum network node for the Autonomi decentralised network. (Rust) | 2026-11-12 | 11 |
-| [WithAutonomi/ant-mobile-ios](https://github.com/WithAutonomi/ant-mobile-ios) | Autonomi iOS demo app — external-signer paid uploads (WalletConnect). Consumes the ant-swift SDK. | 2026-11-11 | 0 |
-| [WithAutonomi/ant-mobile-android](https://github.com/WithAutonomi/ant-mobile-android) | Autonomi Android demo app — external-signer paid uploads (WalletConnect). Consumes com.autonomi:ant-android from ant-maven. | 2026-11-11 | 0 |
-| [WithAutonomi/ant-android](https://github.com/WithAutonomi/ant-android) | Kotlin/Android bindings for Autonomi, generated from the ant-sdk FFI crate via UniFFI. Ships as an .aar. | 2026-11-11 | 0 |
-| [WithAutonomi/ant-swift](https://github.com/WithAutonomi/ant-swift) | Swift bindings for Autonomi (iOS/macOS), generated from the ant-sdk FFI crate via UniFFI. | 2026-11-11 | 0 |
-| [WithAutonomi/ant-maven](https://github.com/WithAutonomi/ant-maven) | Maven repository (GitHub Pages) for Autonomi Android SDK artifacts — add maven("https://withautonomi.github.io/ant-maven/") | 2026-11-11 | 0 |
-| [WithAutonomi/autonomi-developer-docs](https://github.com/WithAutonomi/autonomi-developer-docs) | Developer documentation for building on Autonomi, maintained in Markdown and synced to GitBook. | 2026-11-09 | 0 |
-| [WithAutonomi/ant-protocol](https://github.com/WithAutonomi/ant-protocol) | The Autonomi network's wire protocol crate | 2026-11-05 | 0 |
-| [tobtill/ai-levels](https://github.com/tobtill/ai-levels) | Från ingen AI till bara AI - 9 nivåer av autonomi (Slidev deck) | 2026-11-04 | 0 |
-| [WithAutonomi/autonomi-llm-docs](https://github.com/WithAutonomi/autonomi-llm-docs) | LLM-readable documentation for the Autonomi Network. Implements llms.txt standard and provides clean markdown versions of key content served at autonomi.com | 2026-11-03 | 1 |
-| [Mic23-01/antigravity-template](https://github.com/Mic23-01/antigravity-template) | Template sperimentale per agenti autonomi, con memoria su ChromaDB e file e guardrail | 2026-11-03 | 0 |
-| [WithAutonomi/evmlib](https://github.com/WithAutonomi/evmlib) | EVM payment integration for Autonomi - ANT payments with external-signer support. | 2026-09-28 | 1 |
-| [WithAutonomi/autonomi-roadmap](https://github.com/WithAutonomi/autonomi-roadmap) | GitHub-driven roadmap content shim for Autonomi/Framer | 2026-11-02 | 0 |
-| [WithAutonomi/indelible](https://github.com/WithAutonomi/indelible) | Enterprise storage gateway for Autonomi - REST API, admin dashboard, and OIDC/SCIM identity integration. (Go + Vue) | 2026-10-30 | 0 |
-| [WithAutonomi/antd-php](https://github.com/WithAutonomi/antd-php) | PHP SDK for the antd daemon (Autonomi). Read-only mirror of ant-sdk/antd-php for Packagist — open issues and PRs on WithAutonomi/ant-sdk. | 2026-10-23 | 0 |
-| [aed900/antseal](https://github.com/aed900/antseal) | antseal — proof-of-existence & selective-disclosure sealing on Autonomi 2.0 | 2026-10-20 | 0 |
-| [ethrx-dev/zknode-autonomi-alpha](https://github.com/ethrx-dev/zknode-autonomi-alpha) | ZKNode Autonomi - Mixnet infrastructure with walletshield, zkchat, dashboard, and ant node | 2026-10-15 | 0 |
-| [AlessioGori05/business-autonomo](https://github.com/AlessioGori05/business-autonomo) | Micro-business online autonomi su GitHub Actions | 2026-10-11 | 0 |
-| [Lapi5100/fattura-forfettari-xml](https://github.com/Lapi5100/fattura-forfettari-xml) | Il programma crea e gestisce fatture elettroniche per lavoratori autonomi che adottano il regime forfettario. Il file generato in formato xml  è pronto per l'invio, non usa sistema SDI. | 2026-10-05 | 0 |
-| [CooperWaNg-py/formicaio-app-store](https://github.com/CooperWaNg-py/formicaio-app-store) | umbrelOS community app store for Formicaio (Autonomi node manager) | 2026-10-01 | 0 |
-| [WithAutonomi/api](https://github.com/WithAutonomi/api) | Autonomi storage-cost estimates, ANT token supply data, and guidance for accessing the network through local APIs and clients. | 2026-09-30 | 0 |
-| [sandy1000-dev/Autonomi-Downloader](https://github.com/sandy1000-dev/Autonomi-Downloader) | A browser based downloader for the Autonomi network | 2026-09-29 | 1 |
-| [ilreplicante/micro-siti](https://github.com/ilreplicante/micro-siti) | Costruttore di micro‑sistemi digitali. Creo strumenti semplici, veloci e autonomi: micro‑siti, utility, pannelli Linux, generatori. Cammino nella città e trasformo ciò che vedo in codice minimale. | 2026-08-31 | 0 |
-| [An0nym0usl/Nexus](https://github.com/An0nym0usl/Nexus) |  Nexus  Simulazione di una città con agenti autonomi: economia, lavoro, democrazia, salute, trasporti e dialoghi opzionali via LLM. Interfaccia web in tempo reale (mappa 2D e 3D), server Node.js con WebSocket e REST API. | 2026-08-27 | 0 |
-| [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
-| [iweave/antfaucet](https://github.com/iweave/antfaucet) | Faucet for Autonomi Network Token (ANT) | 2026-08-22 | 0 |
-| [Rushing-to-freedom/Watch-It](https://github.com/Rushing-to-freedom/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-08-12 | 0 |
-| [WithAutonomi/antget](https://github.com/WithAutonomi/antget) | curl/wget but for Autonomi | 2026-08-10 | 0 |
-| [WithAutonomi/.github](https://github.com/WithAutonomi/.github) | Organisation profile for Autonomi | 2026-08-07 | 0 |
-| [WithAutonomi/autonomi-token-docs](https://github.com/WithAutonomi/autonomi-token-docs) | User documentation and guides for the Autonomi Network Token. Maintained in Markdown and synced to GitBook. | 2026-08-07 | 0 |
-| [WithAutonomi/autonomi-node-docs](https://github.com/WithAutonomi/autonomi-node-docs) | Documentation for running and operating Nodes on Autonomi. Maintained in markdown and synced to GitBook. | 2026-08-07 | 0 |
-| [WithAutonomi/autonomi-learn-docs](https://github.com/WithAutonomi/autonomi-learn-docs) | Public Learn documentation for Autonomi, maintained in Markdown, synced to GitBook, and serving as the main entry point for docs.autonomi.com. | 2026-08-07 | 0 |
-| [WithAutonomi/autonomi-app-docs](https://github.com/WithAutonomi/autonomi-app-docs) | Documentation for the Autonomi App (docs.autonomi.com/app) | 2026-08-07 | 0 |
-| [kooshikooo-lab/autonomi-code-assistant](https://github.com/kooshikooo-lab/autonomi-code-assistant) | Code-assistant adapted for the Autonomi (ex-SAFE/MaidSafe) network: user-owned storage, peer hosting, MCP integration | 2026-08-07 | 0 |
-| [davidealbertazzi97-jpg/TeacherAgent.ex](https://github.com/davidealbertazzi97-jpg/TeacherAgent.ex) | Fork di eXeLearning modificato nel rispetto delle licenze per integrarsi con agenti AI autonomi (es. OpenCode). Progettato per automatizzare la creazione di contenuti e giochi didattici interattivi. | 2026-08-04 | 0 |
-| [mauro-mura/legacy-blog-examples](https://github.com/mauro-mura/legacy-blog-examples) | Code examples for the {bit Autonomi} blog series on Jentic | 2026-07-19 | 0 |
-| [aed900/saorsa-autonomi](https://github.com/aed900/saorsa-autonomi) | Independent clean rebuild of Autonomi using Saorsa Labs' networking stack — replacing libp2p with post-quantum QUIC (ant-quic + saorsa-core). Not an official MaidSafe or Saorsa Labs repository. | 2026-07-11 | 0 |
-| [ambled/fakenode](https://github.com/ambled/fakenode) | Fake autonomi node simulator | 2026-07-04 | 0 |
-| [FabioLiberti/mbo-fedpixel2-GAI](https://github.com/FabioLiberti/mbo-fedpixel2-GAI) | Agent Laboratory v2 × Generative Agents. Ricercatori autonomi con architettura cognitiva believable in un ecosistema di Federated Learning distribuito: simulazione multi-agente con pipeline cognitiva completa, sistema di memoria a tre livelli, dialoghi LLM-driven role-aware, navigazione A*, Differential Privacy e analytics in tempo reale. | 2026-04-02 | 0 |
-| [Kallkollen/WASP](https://github.com/Kallkollen/WASP) | Källkollen-granskning av WASP – Wallenberg AI, Autonomous Systems and Software Program – som svensk AI-, autonomi- och beslutsstödsinfrastruktur. PDF med källor, metod, klassningar och gränsdragningar. | 2026-06-30 | 0 |
-| [jpmartinez11-png/autonomo.github.io](https://github.com/jpmartinez11-png/autonomo.github.io) | autonomi 1 especializada  | 2026-06-17 | 0 |
-| [xQUANTUMTECH/matrix](https://github.com/xQUANTUMTECH/matrix) | MATRIX — agenti AI autonomi che vivono e cooperano in un mondo Minecraft osservato dal pubblico (Truman Show). Su base mindcraft (MIT). | 2026-06-06 | 0 |
-| [rosariomoscato/agentic-coding-boilerplate](https://github.com/rosariomoscato/agentic-coding-boilerplate) | Un boilerplate completo per agentic coding con autenticazione, database PostgreSQL, funzionalità di chat AI e componenti UI moderni - perfetto per costruire applicazioni basate sull'intelligenza artificiale e agenti autonomi. | 2026-05-28 | 0 |
-| [ragionevolonta/matematica-applicata](https://github.com/ragionevolonta/matematica-applicata) | la spesa come strumento per studiare le somme ed essere autonomi | 2026-05-27 | 0 |
-| [maidsafe/ant-ffi](https://github.com/maidsafe/ant-ffi) | Foreign Function Interface (using UniFFI) bindings to Autonomi for Swift, Kotlin and more | 2026-08-18 | 1 |
-| [filippodebiasio2009-lab/capolavoro-unica-simulatore-tattico](https://github.com/filippodebiasio2009-lab/capolavoro-unica-simulatore-tattico) | Sviluppo da zero in Java di un simulatore tattico ad agenti autonomi guidati da Reti Neurali. Progetto per il Capolavoro di Unica. | 2026-05-17 | 0 |
-| [LolloRega/CoreVision-Lidar-Perception-Pipeline](https://github.com/LolloRega/CoreVision-Lidar-Perception-Pipeline) | Pipeline di percezione 3D per veicoli autonomi: elaborazione di dataset KITTI, filtraggio spaziale e segmentazione di oggetti in tempo reale. | 2026-05-14 | 0 |
-| [santoromarco74/agentic](https://github.com/santoromarco74/agentic) | Il modo degli agenti autonomi | 2026-05-14 | 0 |
-| [samakshchhibb/FYP_auditor](https://github.com/samakshchhibb/FYP_auditor) | AUTONOMI auditing app for SME's | 2026-07-18 | 0 |
-| [safenetforum-community/NTracking](https://github.com/safenetforum-community/NTracking) | NTacking Dashboard for Autonomi Network | 2026-04-19 | 3 |
-| [Jabs1989/paste4ever](https://github.com/Jabs1989/paste4ever) | Paste anything. Keep it forever. Powered by Autonomi. | 2026-04-18 | 0 |
-| [abdulshokortalib/rp2040-python](https://github.com/abdulshokortalib/rp2040-python) | Laman GitHub ini menghimpunkan koleksi kod Python untuk menguji dan mempelajari penggunaan papan pengawal Maker Pi RP2040. Kandungannya merangkumi contoh atur cara asas dan praktikal seperti kawalan LED, buzzer, motor, paparan LCD, butang, sensor ultrasonik, serta beberapa projek mini seperti kereta autonomi dan ambulans. | 2026-04-10 | 0 |
-| [nico-gordon-gilles/nova-autonomi](https://github.com/nico-gordon-gilles/nova-autonomi) | Autonomi — Autonomous behavior layer for Nova AI assistant | 2026-04-13 | 1 |
-| [lynz-tonomi/autonomi-website](https://github.com/lynz-tonomi/autonomi-website) | Public assets and scripts for the Autonomi Webflow website (www.autonomi.llc) | 2026-04-13 | 0 |
-| [AUtonomiAutomations/onboardingApp](https://github.com/AUtonomiAutomations/onboardingApp) | onboarding app for autonomi clients / freelancers / owners | 2026-04-07 | 0 |
-| [kylabuildsthings-oss/autonomi](https://github.com/kylabuildsthings-oss/autonomi) | Autonomi is an autonomous lending agent on Arc that transforms tokenized Treasury bills (USYC) into dynamic, self-managing credit lines. | 2026-04-01 | 0 |
-| [Sajad-Ghadiri/RoboticsAcademyPolimi](https://github.com/Sajad-Ghadiri/RoboticsAcademyPolimi) | ROBOTICS ACADEMY: UN CORSO SUI ROBOT MOBILI AUTONOMI [Marzo 2026 - Aprile 2026] (FAGIANO LORENZO MARIO) [2025-26] | 2026-03-30 | 0 |
-| [teschi010/Vitapage](https://github.com/teschi010/Vitapage) | VitaPage trasforma file HTML in agenti AI autonomi. Usando WebGPU, l'intelligenza vive nel browser senza server esterni. L'agente analizza la pagina, interagisce e modifica il DOM in tempo reale, evolvendosi con la chat. Una soluzione a costo zero, privata e offline per un web dove ogni sito è un assistente intelligente capace di auto-modellarsi. | 2026-03-22 | 0 |
-| [traktion/antid](https://github.com/traktion/antid) | AntID is a specification and implementation to store personal identification in a standard way on Autonomi Network  | 2026-03-17 | 0 |
-| [willief/discord-message-analyzer](https://github.com/willief/discord-message-analyzer) | A Python tool for analyzing Discord message exports to track user activity and interactions in the Autonomi community and beyond | 2026-03-09 | 1 |
-| [applegeo/Hackathlon_2026](https://github.com/applegeo/Hackathlon_2026) | i guess bro... - trafic agenti autonomi - v2x | 2026-04-27 | 0 |
-| [maidsafe/evm-smart-contracts](https://github.com/maidsafe/evm-smart-contracts) | All smart contracts used for Autonomi | 2026-02-27 | 0 |
-| [iweave/weave-node-manager](https://github.com/iweave/weave-node-manager) | Decentralized node management tool for Autonomi | 2026-02-18 | 0 |
-| [Mijobalic/AI-Market](https://github.com/Mijobalic/AI-Market) | Decentralized inference marketplace for Free and Bound AI on Autonomi | 2026-01-09 | 0 |
-| [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
-| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
-| [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
-| [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
-| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-11 | 1 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
 | [WithAutonomi/ant-protocol](https://github.com/WithAutonomi/ant-protocol) | The Autonomi network's wire protocol crate | 2026-11-05 | 0 |
@@ -244,7 +244,7 @@
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
-| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-11 | 1 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
 | [WithAutonomi/ant-protocol](https://github.com/WithAutonomi/ant-protocol) | The Autonomi network's wire protocol crate | 2026-11-05 | 0 |
