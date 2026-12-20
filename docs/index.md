@@ -3,13 +3,13 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [WithAutonomi/ant-browser-extension](https://github.com/WithAutonomi/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-14 | 1 |
 | [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [WithAutonomi/ant-ui](https://github.com/WithAutonomi/ant-ui) | The Autonomi desktop app for managing nodes and files. (Tauri 2 + Nuxt 3 + Vue 3) | 2026-11-11 | 1 |
 | [Thomas5624/nexa-team](https://github.com/Thomas5624/nexa-team) | Dipendenti AI autonomi che lavorano sul tuo computer. Tu decidi, loro lavorano. (vetrina, codice privato) | 2026-12-14 | 0 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
@@ -103,13 +103,13 @@
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
+| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [WithAutonomi/ant-browser-extension](https://github.com/WithAutonomi/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-14 | 1 |
 | [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
-| [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [WithAutonomi/ant-ui](https://github.com/WithAutonomi/ant-ui) | The Autonomi desktop app for managing nodes and files. (Tauri 2 + Nuxt 3 + Vue 3) | 2026-11-11 | 1 |
 | [Thomas5624/nexa-team](https://github.com/Thomas5624/nexa-team) | Dipendenti AI autonomi che lavorano sul tuo computer. Tu decidi, loro lavorano. (vetrina, codice privato) | 2026-12-14 | 0 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
