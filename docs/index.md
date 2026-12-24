@@ -3,6 +3,7 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
+| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
@@ -31,7 +32,6 @@
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
 | [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
-| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [ZefangGuo/mesoscopic-platoon-sumo](https://github.com/ZefangGuo/mesoscopic-platoon-sumo) | Ambiente di simulazione SUMO/TraCI in Python per il controllo mesoscopico di plotoni di veicoli autonomi connessi (controllore a spaziatura costante e variabile). | 2026-11-24 | 0 |
 | [iweave/ant-faucet-status](https://github.com/iweave/ant-faucet-status) | Autonomi faucet maintenance page | 2026-11-24 | 0 |
 | [DaniloFox-ai/aethel](https://github.com/DaniloFox-ai/aethel) | Aethel — Intelligenza Artificiale Sovrana by TerminusCode | Piattaforma Enterprise per Agenti Autonomi, Skill Verificate, REST API & MCP. | 2026-11-18 | 0 |
@@ -47,7 +47,7 @@
 | [WithAutonomi/ant-protocol](https://github.com/WithAutonomi/ant-protocol) | The Autonomi network's wire protocol crate | 2026-11-05 | 0 |
 | [tobtill/ai-levels](https://github.com/tobtill/ai-levels) | Från ingen AI till bara AI - 9 nivåer av autonomi (Slidev deck) | 2026-11-04 | 0 |
 | [WithAutonomi/autonomi-llm-docs](https://github.com/WithAutonomi/autonomi-llm-docs) | LLM-readable documentation for the Autonomi Network. Implements llms.txt standard and provides clean markdown versions of key content served at autonomi.com | 2026-12-20 | 2 |
-| [Mic23-01/antigravity-template](https://github.com/Mic23-01/antigravity-template) | Template sperimentale per agenti autonomi, con memoria su ChromaDB e file e guardrail | 2026-11-03 | 0 |
+| [Mic23-01/antigravity-template](https://github.com/Mic23-01/antigravity-template) | Template sperimentale per agenti autonomi, con memoria su ChromaDB e file e guardrail | 2026-12-24 | 1 |
 | [WithAutonomi/evmlib](https://github.com/WithAutonomi/evmlib) | EVM payment integration for Autonomi - ANT payments with external-signer support. | 2026-09-28 | 1 |
 | [WithAutonomi/autonomi-roadmap](https://github.com/WithAutonomi/autonomi-roadmap) | GitHub-driven roadmap content shim for Autonomi/Framer | 2026-11-02 | 0 |
 | [WithAutonomi/indelible](https://github.com/WithAutonomi/indelible) | Enterprise storage gateway for Autonomi - REST API, admin dashboard, and OIDC/SCIM identity integration. (Go + Vue) | 2026-10-30 | 0 |
@@ -103,6 +103,7 @@
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
+| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
@@ -131,7 +132,6 @@
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
 | [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
-| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [ZefangGuo/mesoscopic-platoon-sumo](https://github.com/ZefangGuo/mesoscopic-platoon-sumo) | Ambiente di simulazione SUMO/TraCI in Python per il controllo mesoscopico di plotoni di veicoli autonomi connessi (controllore a spaziatura costante e variabile). | 2026-11-24 | 0 |
 | [iweave/ant-faucet-status](https://github.com/iweave/ant-faucet-status) | Autonomi faucet maintenance page | 2026-11-24 | 0 |
 | [DaniloFox-ai/aethel](https://github.com/DaniloFox-ai/aethel) | Aethel — Intelligenza Artificiale Sovrana by TerminusCode | Piattaforma Enterprise per Agenti Autonomi, Skill Verificate, REST API & MCP. | 2026-11-18 | 0 |
@@ -147,7 +147,7 @@
 | [WithAutonomi/ant-protocol](https://github.com/WithAutonomi/ant-protocol) | The Autonomi network's wire protocol crate | 2026-11-05 | 0 |
 | [tobtill/ai-levels](https://github.com/tobtill/ai-levels) | Från ingen AI till bara AI - 9 nivåer av autonomi (Slidev deck) | 2026-11-04 | 0 |
 | [WithAutonomi/autonomi-llm-docs](https://github.com/WithAutonomi/autonomi-llm-docs) | LLM-readable documentation for the Autonomi Network. Implements llms.txt standard and provides clean markdown versions of key content served at autonomi.com | 2026-12-20 | 2 |
-| [Mic23-01/antigravity-template](https://github.com/Mic23-01/antigravity-template) | Template sperimentale per agenti autonomi, con memoria su ChromaDB e file e guardrail | 2026-11-03 | 0 |
+| [Mic23-01/antigravity-template](https://github.com/Mic23-01/antigravity-template) | Template sperimentale per agenti autonomi, con memoria su ChromaDB e file e guardrail | 2026-12-24 | 1 |
 | [WithAutonomi/evmlib](https://github.com/WithAutonomi/evmlib) | EVM payment integration for Autonomi - ANT payments with external-signer support. | 2026-09-28 | 1 |
 | [WithAutonomi/autonomi-roadmap](https://github.com/WithAutonomi/autonomi-roadmap) | GitHub-driven roadmap content shim for Autonomi/Framer | 2026-11-02 | 0 |
 | [WithAutonomi/indelible](https://github.com/WithAutonomi/indelible) | Enterprise storage gateway for Autonomi - REST API, admin dashboard, and OIDC/SCIM identity integration. (Go + Vue) | 2026-10-30 | 0 |
