@@ -3,8 +3,8 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
-| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
+| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
@@ -103,8 +103,8 @@
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
-| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
+| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
