@@ -3,6 +3,7 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
+| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
@@ -23,7 +24,6 @@
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
 | [Rushing-to-freedom/autonomi-pointer-escrow](https://github.com/Rushing-to-freedom/autonomi-pointer-escrow) | Trustless escrow for buying and selling Pointers in Autonomi 2.0, settled in ANT on Arbitrum One. | 2026-12-11 | 1 |
-| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
@@ -103,6 +103,7 @@
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
+| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
@@ -123,7 +124,6 @@
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
 | [Rushing-to-freedom/autonomi-pointer-escrow](https://github.com/Rushing-to-freedom/autonomi-pointer-escrow) | Trustless escrow for buying and selling Pointers in Autonomi 2.0, settled in ANT on Arbitrum One. | 2026-12-11 | 1 |
-| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
@@ -203,12 +203,12 @@
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
+| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
-| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
 | [WithAutonomi/ant-protocol](https://github.com/WithAutonomi/ant-protocol) | The Autonomi network's wire protocol crate | 2026-11-05 | 0 |
@@ -240,12 +240,12 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
+| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
-| [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-11-11 | 8 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
 | [WithAutonomi/ant-protocol](https://github.com/WithAutonomi/ant-protocol) | The Autonomi network's wire protocol crate | 2026-11-05 | 0 |
@@ -277,6 +277,7 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
+| [jrm26289-ai/sturdy-octo-sniffle](https://github.com/jrm26289-ai/sturdy-octo-sniffle) | Secure my personal divace safety location safe network data location my personal email account access to help my personal divace location y | 2026-12-25 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
 | [Hadooshi/Iran-DNS-Toolbox](https://github.com/Hadooshi/Iran-DNS-Toolbox) | ⚡ 1-Click Windows DNS Changer & Anti-Sanction Tool for Iran (Shecan, Electro, Radar, 403, Begzar) — 48 servers, ping & Port 53 test, safe network reset | ابزار تغییر دی‌ان‌اس و رفع تحریم ویندوز | 2026-12-21 | 2 |
 | [Amethyst001/Protocol-Resurrection-Machine](https://github.com/Amethyst001/Protocol-Resurrection-Machine) | Next-generation meta-programming system that transforms declarative YAML specs into type-safe network protocol implementations, MCP tools, and interactive web workbenches. | 2026-09-21 | 0 |
@@ -334,6 +335,7 @@
 | [happybeing/safe-filesystem](https://github.com/happybeing/safe-filesystem) | A POSIX compatible 'local-first' filesystem API for Safe Network | 2024-02-19 | 0 |
 | [happybeing/shareable-p2p-drive](https://github.com/happybeing/shareable-p2p-drive) | A secure, shareable, decentralised drive for Safe Network with local-first, multi-user read/write access | 2024-02-19 | 0 |
 | [willief/ntracking](https://github.com/willief/ntracking) | Set Up Safe Network Nodes Stats & Tracking. | 2024-02-10 | 0 |
+| [jrm26289-ai/sturdy-octo-sniffle](https://github.com/jrm26289-ai/sturdy-octo-sniffle) | Secure my personal divace safety location safe network data location my personal email account access to help my personal divace location y | 2026-12-25 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
 | [Hadooshi/Iran-DNS-Toolbox](https://github.com/Hadooshi/Iran-DNS-Toolbox) | ⚡ 1-Click Windows DNS Changer & Anti-Sanction Tool for Iran (Shecan, Electro, Radar, 403, Begzar) — 48 servers, ping & Port 53 test, safe network reset | ابزار تغییر دی‌ان‌اس و رفع تحریم ویندوز | 2026-12-21 | 2 |
 | [Amethyst001/Protocol-Resurrection-Machine](https://github.com/Amethyst001/Protocol-Resurrection-Machine) | Next-generation meta-programming system that transforms declarative YAML specs into type-safe network protocol implementations, MCP tools, and interactive web workbenches. | 2026-09-21 | 0 |
