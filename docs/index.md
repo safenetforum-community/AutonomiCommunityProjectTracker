@@ -3,12 +3,12 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
-| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
+| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
+| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
-| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
-| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [WithAutonomi/ant-browser-extension](https://github.com/WithAutonomi/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-14 | 1 |
@@ -101,14 +101,14 @@
 | [iweave/weave-node-manager](https://github.com/iweave/weave-node-manager) | Decentralized node management tool for Autonomi | 2026-02-18 | 0 |
 | [Mijobalic/AI-Market](https://github.com/Mijobalic/AI-Market) | Decentralized inference marketplace for Free and Bound AI on Autonomi | 2026-01-09 | 0 |
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
-| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
+| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2026-12-28 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
-| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
+| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
+| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
-| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
-| [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [WithAutonomi/ant-browser-extension](https://github.com/WithAutonomi/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-14 | 1 |
@@ -201,10 +201,10 @@
 | [iweave/weave-node-manager](https://github.com/iweave/weave-node-manager) | Decentralized node management tool for Autonomi | 2026-02-18 | 0 |
 | [Mijobalic/AI-Market](https://github.com/Mijobalic/AI-Market) | Decentralized inference marketplace for Free and Bound AI on Autonomi | 2026-01-09 | 0 |
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
-| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
+| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2026-12-28 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
-| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
@@ -220,7 +220,7 @@
 | [safenetforum-community/NTracking](https://github.com/safenetforum-community/NTracking) | NTacking Dashboard for Autonomi Network | 2026-04-19 | 3 |
 | [traktion/antid](https://github.com/traktion/antid) | AntID is a specification and implementation to store personal identification in a standard way on Autonomi Network  | 2026-03-17 | 0 |
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
-| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
+| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2026-12-28 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
 | [grumbach/ant_tube](https://github.com/grumbach/ant_tube) | A video streaming app for the Autonomi Network | 2025-09-19 | 0 |
 | [zettawatt/colonylib](https://github.com/zettawatt/colonylib) | Rust library implementing the Colony metadata framework for the Autonomi network | 2026-04-08 | 0 |
@@ -240,8 +240,8 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
-| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
+| [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [bochaco/formicaio](https://github.com/bochaco/formicaio) | Formicaio is an intuitive application designed to help you run nodes on the Autonomi network. This P2P network allows users to share storage and bandwidth in exchange for ANT tokens, an ERC-20 token on the Arbitrum One network. | 2026-11-10 | 5 |
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
@@ -257,7 +257,7 @@
 | [safenetforum-community/NTracking](https://github.com/safenetforum-community/NTracking) | NTacking Dashboard for Autonomi Network | 2026-04-19 | 3 |
 | [traktion/antid](https://github.com/traktion/antid) | AntID is a specification and implementation to store personal identification in a standard way on Autonomi Network  | 2026-03-17 | 0 |
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
-| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2025-12-31 | 1 |
+| [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2026-12-28 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
 | [grumbach/ant_tube](https://github.com/grumbach/ant_tube) | A video streaming app for the Autonomi Network | 2025-09-19 | 0 |
 | [zettawatt/colonylib](https://github.com/zettawatt/colonylib) | Rust library implementing the Colony metadata framework for the Autonomi network | 2026-04-08 | 0 |
@@ -277,6 +277,7 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
+| [algospider/Galaxy5GSuite](https://github.com/algospider/Galaxy5GSuite) | Standalone Samsung Galaxy 5G diagnostics, crash-safe network mode controls, stability testing & built-in Wireless ADB (Kotlin / Compose / Material 3) | 2026-12-27 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
 | [jrm26289-ai/sturdy-octo-sniffle](https://github.com/jrm26289-ai/sturdy-octo-sniffle) | Secure my personal divace safety location safe network data location my personal email account access to help my personal divace location y | 2026-12-25 | 0 |
 | [Hadooshi/Iran-DNS-Toolbox](https://github.com/Hadooshi/Iran-DNS-Toolbox) | ⚡ 1-Click Windows DNS Changer & Anti-Sanction Tool for Iran (Shecan, Electro, Radar, 403, Begzar) — 48 servers, ping & Port 53 test, safe network reset | ابزار تغییر دی‌ان‌اس و رفع تحریم ویندوز | 2026-12-21 | 2 |
@@ -335,6 +336,7 @@
 | [happybeing/safe-filesystem](https://github.com/happybeing/safe-filesystem) | A POSIX compatible 'local-first' filesystem API for Safe Network | 2024-02-19 | 0 |
 | [happybeing/shareable-p2p-drive](https://github.com/happybeing/shareable-p2p-drive) | A secure, shareable, decentralised drive for Safe Network with local-first, multi-user read/write access | 2024-02-19 | 0 |
 | [willief/ntracking](https://github.com/willief/ntracking) | Set Up Safe Network Nodes Stats & Tracking. | 2024-02-10 | 0 |
+| [algospider/Galaxy5GSuite](https://github.com/algospider/Galaxy5GSuite) | Standalone Samsung Galaxy 5G diagnostics, crash-safe network mode controls, stability testing & built-in Wireless ADB (Kotlin / Compose / Material 3) | 2026-12-27 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
 | [jrm26289-ai/sturdy-octo-sniffle](https://github.com/jrm26289-ai/sturdy-octo-sniffle) | Secure my personal divace safety location safe network data location my personal email account access to help my personal divace location y | 2026-12-25 | 0 |
 | [Hadooshi/Iran-DNS-Toolbox](https://github.com/Hadooshi/Iran-DNS-Toolbox) | ⚡ 1-Click Windows DNS Changer & Anti-Sanction Tool for Iran (Shecan, Electro, Radar, 403, Begzar) — 48 servers, ping & Port 53 test, safe network reset | ابزار تغییر دی‌ان‌اس و رفع تحریم ویندوز | 2026-12-21 | 2 |
