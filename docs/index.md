@@ -4,6 +4,7 @@
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
+| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
@@ -30,7 +31,6 @@
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
-| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
 | [ZefangGuo/mesoscopic-platoon-sumo](https://github.com/ZefangGuo/mesoscopic-platoon-sumo) | Ambiente di simulazione SUMO/TraCI in Python per il controllo mesoscopico di plotoni di veicoli autonomi connessi (controllore a spaziatura costante e variabile). | 2026-11-24 | 0 |
 | [iweave/ant-faucet-status](https://github.com/iweave/ant-faucet-status) | Autonomi faucet maintenance page | 2026-11-24 | 0 |
@@ -104,6 +104,7 @@
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2026-12-28 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
+| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
@@ -130,7 +131,6 @@
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
-| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
 | [ZefangGuo/mesoscopic-platoon-sumo](https://github.com/ZefangGuo/mesoscopic-platoon-sumo) | Ambiente di simulazione SUMO/TraCI in Python per il controllo mesoscopico di plotoni di veicoli autonomi connessi (controllore a spaziatura costante e variabile). | 2026-11-24 | 0 |
 | [iweave/ant-faucet-status](https://github.com/iweave/ant-faucet-status) | Autonomi faucet maintenance page | 2026-11-24 | 0 |
@@ -277,8 +277,8 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
-| [algospider/Galaxy5GSuite](https://github.com/algospider/Galaxy5GSuite) | Standalone Samsung Galaxy 5G diagnostics, crash-safe network mode controls, stability testing & built-in Wireless ADB (Kotlin / Compose / Material 3) | 2026-12-27 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
+| [algospider/Galaxy5GSuite](https://github.com/algospider/Galaxy5GSuite) | Standalone Samsung Galaxy 5G diagnostics, crash-safe network mode controls, stability testing & built-in Wireless ADB (Kotlin / Compose / Material 3) | 2026-12-27 | 0 |
 | [jrm26289-ai/sturdy-octo-sniffle](https://github.com/jrm26289-ai/sturdy-octo-sniffle) | Secure my personal divace safety location safe network data location my personal email account access to help my personal divace location y | 2026-12-25 | 0 |
 | [Hadooshi/Iran-DNS-Toolbox](https://github.com/Hadooshi/Iran-DNS-Toolbox) | ⚡ 1-Click Windows DNS Changer & Anti-Sanction Tool for Iran (Shecan, Electro, Radar, 403, Begzar) — 48 servers, ping & Port 53 test, safe network reset | ابزار تغییر دی‌ان‌اس و رفع تحریم ویندوز | 2026-12-21 | 2 |
 | [Amethyst001/Protocol-Resurrection-Machine](https://github.com/Amethyst001/Protocol-Resurrection-Machine) | Next-generation meta-programming system that transforms declarative YAML specs into type-safe network protocol implementations, MCP tools, and interactive web workbenches. | 2026-09-21 | 0 |
@@ -336,8 +336,8 @@
 | [happybeing/safe-filesystem](https://github.com/happybeing/safe-filesystem) | A POSIX compatible 'local-first' filesystem API for Safe Network | 2024-02-19 | 0 |
 | [happybeing/shareable-p2p-drive](https://github.com/happybeing/shareable-p2p-drive) | A secure, shareable, decentralised drive for Safe Network with local-first, multi-user read/write access | 2024-02-19 | 0 |
 | [willief/ntracking](https://github.com/willief/ntracking) | Set Up Safe Network Nodes Stats & Tracking. | 2024-02-10 | 0 |
-| [algospider/Galaxy5GSuite](https://github.com/algospider/Galaxy5GSuite) | Standalone Samsung Galaxy 5G diagnostics, crash-safe network mode controls, stability testing & built-in Wireless ADB (Kotlin / Compose / Material 3) | 2026-12-27 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
+| [algospider/Galaxy5GSuite](https://github.com/algospider/Galaxy5GSuite) | Standalone Samsung Galaxy 5G diagnostics, crash-safe network mode controls, stability testing & built-in Wireless ADB (Kotlin / Compose / Material 3) | 2026-12-27 | 0 |
 | [jrm26289-ai/sturdy-octo-sniffle](https://github.com/jrm26289-ai/sturdy-octo-sniffle) | Secure my personal divace safety location safe network data location my personal email account access to help my personal divace location y | 2026-12-25 | 0 |
 | [Hadooshi/Iran-DNS-Toolbox](https://github.com/Hadooshi/Iran-DNS-Toolbox) | ⚡ 1-Click Windows DNS Changer & Anti-Sanction Tool for Iran (Shecan, Electro, Radar, 403, Begzar) — 48 servers, ping & Port 53 test, safe network reset | ابزار تغییر دی‌ان‌اس و رفع تحریم ویندوز | 2026-12-21 | 2 |
 | [Amethyst001/Protocol-Resurrection-Machine](https://github.com/Amethyst001/Protocol-Resurrection-Machine) | Next-generation meta-programming system that transforms declarative YAML specs into type-safe network protocol implementations, MCP tools, and interactive web workbenches. | 2026-09-21 | 0 |
