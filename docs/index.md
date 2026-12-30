@@ -4,6 +4,7 @@
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
+| [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
 | [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
@@ -20,7 +21,6 @@
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
 | [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
-| [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
 | [YodelSinatra/Compiletter](https://github.com/YodelSinatra/Compiletter) | Generatore di lettere compilabili: crea file HTML autonomi con campi da riempire, destinatari a spunta, stampa ed export Word. Nessuna installazione, funziona offline. | 2026-12-12 | 0 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
@@ -104,6 +104,7 @@
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2026-12-28 | 1 |
 | [grumbach/ant_download](https://github.com/grumbach/ant_download) | Download files from the Autonomi Network | 2025-12-19 | 0 |
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
+| [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
 | [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
@@ -120,7 +121,6 @@
 | [DavidMc0/Antnet](https://github.com/DavidMc0/Antnet) | Loader for websites that are hosted on the Autonomi network | 2026-11-29 | 1 |
 | [Sirexer/SRB2-autonomi-launcher](https://github.com/Sirexer/SRB2-autonomi-launcher) | Universal launcher for SRB2—its main feature is downloading add-ons using Autonomi | 2026-12-07 | 5 |
 | [nkoteskey/daylight](https://github.com/nkoteskey/daylight) | Provenance infrastructure for journalism on the Saorsa Labs + Autonomi stack: verifiable evidence chains and the Daylight Score. | 2026-12-03 | 0 |
-| [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
 | [YodelSinatra/Compiletter](https://github.com/YodelSinatra/Compiletter) | Generatore di lettere compilabili: crea file HTML autonomi con campi da riempire, destinatari a spunta, stampa ed export Word. Nessuna installazione, funziona offline. | 2026-12-12 | 0 |
 | [aautonomicc/watch-site](https://github.com/aautonomicc/watch-site) | Landing page for W@tch — peer-to-peer media player for the Autonomi network | 2026-11-10 | 0 |
 | [Dry-Leaf/pikatto](https://github.com/Dry-Leaf/pikatto) | Catalogues Autonomi mirror of BitTorrent index | 2026-12-08 | 0 |
