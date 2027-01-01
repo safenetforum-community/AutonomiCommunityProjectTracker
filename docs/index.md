@@ -3,6 +3,7 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
+| [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [martameoni98/yoga-atlas](https://github.com/martameoni98/yoga-atlas) | Atlante di yoga e diario di pratica, per sostegno ai praticanti autonomi. | 2026-12-30 | 0 |
@@ -30,7 +31,6 @@
 | [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-12-31 | 7 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
-| [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
 | [ZefangGuo/mesoscopic-platoon-sumo](https://github.com/ZefangGuo/mesoscopic-platoon-sumo) | Ambiente di simulazione SUMO/TraCI in Python per il controllo mesoscopico di plotoni di veicoli autonomi connessi (controllore a spaziatura costante e variabile). | 2026-11-24 | 0 |
@@ -103,6 +103,7 @@
 | [Mijobalic/AI-Market](https://github.com/Mijobalic/AI-Market) | Decentralized inference marketplace for Free and Bound AI on Autonomi | 2026-01-09 | 0 |
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2026-12-28 | 1 |
+| [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
 | [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [martameoni98/yoga-atlas](https://github.com/martameoni98/yoga-atlas) | Atlante di yoga e diario di pratica, per sostegno ai praticanti autonomi. | 2026-12-30 | 0 |
@@ -130,7 +131,6 @@
 | [grumbach/antforge](https://github.com/grumbach/antforge) | Git on autonomi | 2026-12-04 | 0 |
 | [WithAutonomi/ant-client](https://github.com/WithAutonomi/ant-client) | Unified CLI and Rust library for storing data on the Autonomi network and managing nodes. | 2026-12-31 | 7 |
 | [JimCollinson/ant-names](https://github.com/JimCollinson/ant-names) | Human-readable names for the Autonomi Network | 2026-12-11 | 2 |
-| [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [andreottigiulio/xScraper](https://github.com/andreottigiulio/xScraper) | Salva tweet da X in file HTML autonomi, con tema e immagini incorporate (console DevTools). | 2026-10-31 | 0 |
 | [rodolfoberretti-hub/alert-sonori-log-grafici](https://github.com/rodolfoberretti-hub/alert-sonori-log-grafici) | Alert sonori in file di log grafici per sistemi autonomi complessi · Sound alerts in graphic log files for complex autonomous systems | 2026-11-28 | 1 |
 | [ZefangGuo/mesoscopic-platoon-sumo](https://github.com/ZefangGuo/mesoscopic-platoon-sumo) | Ambiente di simulazione SUMO/TraCI in Python per il controllo mesoscopico di plotoni di veicoli autonomi connessi (controllore a spaziatura costante e variabile). | 2026-11-24 | 0 |
