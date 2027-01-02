@@ -3,13 +3,14 @@
 
 | Repository | Description | Updated | Stars |
 |------------|-------------|---------|-------|
+| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
+| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
+| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
-| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [martameoni98/yoga-atlas](https://github.com/martameoni98/yoga-atlas) | Atlante di yoga e diario di pratica, per sostegno ai praticanti autonomi. | 2026-12-30 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
 | [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
-| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
@@ -17,7 +18,6 @@
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [WithAutonomi/ant-browser-extension](https://github.com/WithAutonomi/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-14 | 1 |
-| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
 | [WithAutonomi/ant-node](https://github.com/WithAutonomi/ant-node) | The post-quantum network node for the Autonomi decentralised network. (Rust) | 2026-12-31 | 11 |
 | [WithAutonomi/ant-ui](https://github.com/WithAutonomi/ant-ui) | The Autonomi desktop app for managing nodes and files. (Tauri 2 + Nuxt 3 + Vue 3) | 2026-11-11 | 1 |
 | [Thomas5624/nexa-team](https://github.com/Thomas5624/nexa-team) | Dipendenti AI autonomi che lavorano sul tuo computer. Tu decidi, loro lavorano. (vetrina, codice privato) | 2026-12-14 | 0 |
@@ -103,13 +103,14 @@
 | [Mijobalic/AI-Market](https://github.com/Mijobalic/AI-Market) | Decentralized inference marketplace for Free and Bound AI on Autonomi | 2026-01-09 | 0 |
 | [Master-admin-T2/node_earnings_tracker](https://github.com/Master-admin-T2/node_earnings_tracker) | Autonomi network node earnings tracker | 2026-01-08 | 0 |
 | [markwylde/antns](https://github.com/markwylde/antns) | A decentralized domain name system for the Autonomi network. | 2026-12-28 | 1 |
+| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
+| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
+| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [DavidMc0/Photonomi](https://github.com/DavidMc0/Photonomi) | Photo album uploader and viewer that utilises Autonomi storage | 2026-12-05 | 0 |
 | [aautonomicc/Watch-It](https://github.com/aautonomicc/Watch-It) | Media Player app to stream media direct from the Autonomi network | 2026-12-14 | 1 |
-| [DavidMc0/autonomirror](https://github.com/DavidMc0/autonomirror) | Autonomi download mirror button creation and management | 2026-11-07 | 0 |
 | [martameoni98/yoga-atlas](https://github.com/martameoni98/yoga-atlas) | Atlante di yoga e diario di pratica, per sostegno ai praticanti autonomi. | 2026-12-30 | 0 |
 | [luc00/Wayfinder](https://github.com/luc00/Wayfinder) | Wayfinder Studio sposta la memoria del tuo progetto fuori dalla chat. Scomponi un’idea complessa in piccoli ticket autonomi e genera prompt essenziali da incollare in una chat nuova per ogni singolo passo | 2026-11-26 | 0 |
 | [DavidMc0/AntTorrent](https://github.com/DavidMc0/AntTorrent) | BitTorrent client with Autonomi backups so that files remain available when seeders leave. | 2026-12-11 | 0 |
-| [TAVARDT-Italia/geo-search-readiness-it](https://github.com/TAVARDT-Italia/geo-search-readiness-it) | Auditor CLI di prontezza per motori di ricerca IA (GEO) e indicizzazione da parte di agenti autonomi e LLM. | 2026-11-20 | 0 |
 | [vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi](https://github.com/vinilyc/sintesi-finetuning-dataset-agentici-sciami-veicolari-autonomi) | Sintesi e/o Fine-tuning di Dataset Agentici per Sciami Veicolari Autonomi | 2026-12-04 | 0 |
 | [SafeMedia/autonomi-os](https://github.com/SafeMedia/autonomi-os) | Autonomi OS: a desktop operating system in the browser, with its files and apps on the Autonomi network | 2026-12-16 | 2 |
 | [vjt/irc-games](https://github.com/vjt/irc-games) | IRC games — bot autonomi per IRC (suore, impiccato, briscola, scopa, CaH, duello) | 2026-12-08 | 0 |
@@ -117,7 +118,6 @@
 | [WithAutonomi/ant-webex](https://github.com/WithAutonomi/ant-webex) | Browser extension for the Autonomi Network | 2026-08-03 | 0 |
 | [mickvandijke/autonomi-sandbox](https://github.com/mickvandijke/autonomi-sandbox) | Static files for the script sandbox of the Autonomi browser extension | 2026-12-09 | 0 |
 | [WithAutonomi/ant-browser-extension](https://github.com/WithAutonomi/ant-browser-extension) | Chromium extension that opens ant:// links and Autonomi websites straight from storage nodes | 2026-12-14 | 1 |
-| [traktion/chunk-streamer](https://github.com/traktion/chunk-streamer) | Stream Autonomi chunks over futures::stream  | 2026-05-15 | 2 |
 | [WithAutonomi/ant-node](https://github.com/WithAutonomi/ant-node) | The post-quantum network node for the Autonomi decentralised network. (Rust) | 2026-12-31 | 11 |
 | [WithAutonomi/ant-ui](https://github.com/WithAutonomi/ant-ui) | The Autonomi desktop app for managing nodes and files. (Tauri 2 + Nuxt 3 + Vue 3) | 2026-11-11 | 1 |
 | [Thomas5624/nexa-team](https://github.com/Thomas5624/nexa-team) | Dipendenti AI autonomi che lavorano sul tuo computer. Tu decidi, loro lavorano. (vetrina, codice privato) | 2026-12-14 | 0 |
@@ -277,6 +277,8 @@
 | [NAFORadio/TheLifeMachine](https://github.com/NAFORadio/TheLifeMachine) | The first full length community member music album available only on the Autonomi Network.  | 2025-02-21 | 0 |
 | [safenetforum-community/ant-agent](https://github.com/safenetforum-community/ant-agent) | Distributed load and test Agent for the Autonomi Network | 2025-01-25 | 1 |
 | [wiikviz/NTracking](https://github.com/wiikviz/NTracking) | NTacking Dashboard for Autonomi Network | 2024-07-16 | 0 |
+| [0x5446/macos-dictation-audit](https://github.com/0x5446/macos-dictation-audit) | Vendor-neutral Apache-2.0 CLI toolkit for auditing macOS dictation apps (App Sandbox, ScreenCaptureKit TCC, loopback-safe network traffic, physical memory footprint) | 2027-01-02 | 0 |
+| [mrxman9495-ctrl/Xeno-Auto-Network-Booster](https://github.com/mrxman9495-ctrl/Xeno-Auto-Network-Booster) | XENO AUTO NETWORK BOOSTER - root-safe network optimizer by XENO Technology | 2027-01-01 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
 | [algospider/Galaxy5GSuite](https://github.com/algospider/Galaxy5GSuite) | Standalone Samsung Galaxy 5G diagnostics, crash-safe network mode controls, stability testing & built-in Wireless ADB (Kotlin / Compose / Material 3) | 2026-12-30 | 1 |
 | [jrm26289-ai/sturdy-octo-sniffle](https://github.com/jrm26289-ai/sturdy-octo-sniffle) | Secure my personal divace safety location safe network data location my personal email account access to help my personal divace location y | 2026-12-25 | 0 |
@@ -336,6 +338,8 @@
 | [happybeing/safe-filesystem](https://github.com/happybeing/safe-filesystem) | A POSIX compatible 'local-first' filesystem API for Safe Network | 2024-02-19 | 0 |
 | [happybeing/shareable-p2p-drive](https://github.com/happybeing/shareable-p2p-drive) | A secure, shareable, decentralised drive for Safe Network with local-first, multi-user read/write access | 2024-02-19 | 0 |
 | [willief/ntracking](https://github.com/willief/ntracking) | Set Up Safe Network Nodes Stats & Tracking. | 2024-02-10 | 0 |
+| [0x5446/macos-dictation-audit](https://github.com/0x5446/macos-dictation-audit) | Vendor-neutral Apache-2.0 CLI toolkit for auditing macOS dictation apps (App Sandbox, ScreenCaptureKit TCC, loopback-safe network traffic, physical memory footprint) | 2027-01-02 | 0 |
+| [mrxman9495-ctrl/Xeno-Auto-Network-Booster](https://github.com/mrxman9495-ctrl/Xeno-Auto-Network-Booster) | XENO AUTO NETWORK BOOSTER - root-safe network optimizer by XENO Technology | 2027-01-01 | 0 |
 | [safenetforum-community/AutonomiCommunityProjectTracker](https://github.com/safenetforum-community/AutonomiCommunityProjectTracker) |  script to crawl GitHub for projects referencing Autonomomi or SAFE Network | 2026-11-12 | 0 |
 | [algospider/Galaxy5GSuite](https://github.com/algospider/Galaxy5GSuite) | Standalone Samsung Galaxy 5G diagnostics, crash-safe network mode controls, stability testing & built-in Wireless ADB (Kotlin / Compose / Material 3) | 2026-12-30 | 1 |
 | [jrm26289-ai/sturdy-octo-sniffle](https://github.com/jrm26289-ai/sturdy-octo-sniffle) | Secure my personal divace safety location safe network data location my personal email account access to help my personal divace location y | 2026-12-25 | 0 |
